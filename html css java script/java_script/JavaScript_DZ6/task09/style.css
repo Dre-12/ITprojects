@@ -1,0 +1,23 @@
+body {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    color: #222222;
+    background-color: #f5f5f5;
+}
+.book-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+.book {
+    padding: 16px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    background-color: white;
+}
+.book h2 { margin-top: 0; }
+.unavailable { background-color: #eeeeee; }
+.unavailable .book-status { color: #a32828; }
+.hidden { display: none; }
